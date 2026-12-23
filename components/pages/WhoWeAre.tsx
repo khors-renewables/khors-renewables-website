@@ -56,17 +56,17 @@ export default function WhoWeAre() {
       {/* Background photo — fits the section (no zoom) */}
       <div className="absolute inset-0 -z-20">
         <Image
-          src="/who-we-are/final-bg2.png"
-          alt="Khors Renewables team working on solar panel installation"
+          src="/who-we-are/solar-customer-consultation.jpg"
+          alt="Khors Renewables consultant discussing rooftop solar with a customer"
           fill
           sizes="100vw"
-          className="object-cover"
+          className="object-contain object-right-bottom"
         />
       </div>
 
       {/* White wash for text legibility */}
       <div className="absolute inset-0 -z-10 bg-white/65 backdrop-blur-[0.1875rem] lg:hidden" />
-      <div className="absolute inset-0 -z-10 hidden bg-[linear-gradient(to_right,rgba(255,255,255,0.92)_0%,rgba(255,255,255,0.7)_28%,rgba(255,255,255,0.2)_52%,rgba(255,255,255,0)_66%)] lg:block" />
+      <div className="absolute inset-0 -z-10 hidden bg-[linear-gradient(to_right,#fff_0%,#fff_28%,rgba(255,255,255,0.95)_34%,rgba(255,255,255,0.7)_40%,rgba(255,255,255,0.25)_48%,rgba(255,255,255,0)_58%)] lg:block" />
 
       <div className="relative flex w-full flex-1 flex-col justify-between px-5 pb-6 pt-8 sm:px-8 sm:pt-10 lg:px-[6.25rem] lg:pb-[1.375rem] lg:pt-[2.5rem]">
         {/* Left column content */}

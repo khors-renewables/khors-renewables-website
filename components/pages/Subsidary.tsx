@@ -73,11 +73,11 @@ const benefits = [
 
 export default function Subsidary() {
   return (
-    <section id="subsidary" className="relative isolate w-full flex flex-col overflow-hidden lg:min-h-[calc(100svh_-_5.75rem)]">
+    <section id="subsidary" className="relative isolate w-full flex flex-col overflow-hidden lg:aspect-[3/2]">
       {/* Background image */}
       <Image
-        src="/subsidary/background4.png"
-        alt="Government subsidy benefits for solar installations"
+        src="/subsidary/solar-subsidy-consultation.jpg"
+        alt="Khors Renewables representative holding a white board beside solar panels"
         fill
         sizes="100vw"
         className="-z-20 object-cover object-[center_20%]"
@@ -90,7 +90,7 @@ export default function Subsidary() {
       <div className="absolute inset-0 -z-10 hidden bg-[linear-gradient(to_right,rgba(255,255,255,0.93)_0%,rgba(255,255,255,0.78)_28%,rgba(255,255,255,0.25)_52%,rgba(255,255,255,0)_65%)] lg:block" />
 
       {/* Main content */}
-      <div className="relative flex flex-1 w-full flex-col px-5 py-[1.75rem] sm:px-8 md:flex-row md:items-center md:gap-[1.875rem] lg:gap-[3.125rem] lg:px-[5rem] lg:py-[2.5rem]">
+      <div className="relative flex flex-1 w-full flex-col px-5 py-[1.75rem] sm:px-8 md:flex-row md:items-center md:gap-[1.875rem] lg:static lg:gap-[3.125rem] lg:px-[5rem] lg:py-[2.5rem]">
         {/* Left column */}
         <div className="flex w-full flex-col justify-center md:max-[1199.98px]:w-1/2 md:max-[1199.98px]:max-w-none md:max-w-[25rem] md:shrink-0 lg:max-w-[27.5rem]">
           <h2 className="font-display text-[2.125rem] font-bold leading-[1.08] text-navy sm:text-[2.625rem] lg:text-[3.25rem]">
@@ -144,8 +144,8 @@ export default function Subsidary() {
           column (w-1/2, no flex-grow). At >=1200px it reverts to filling
           the remaining flex space. Below 768px it stacks under the text.
         */}
-        <div className="mt-[1.5rem] flex w-full min-w-0 flex-1 items-end justify-center md:mt-0 md:justify-start md:pb-[0.375rem] md:pl-[3rem] md:max-[1199.98px]:w-1/2 md:max-[1199.98px]:flex-none md:max-[1199.98px]:justify-center md:max-[1199.98px]:pl-0 md:max-[1199.98px]:-translate-x-[14%] lg:pb-[0.625rem] lg:pl-[5rem]">
-          <div className="w-full max-w-[28rem] rounded-[0.75rem] bg-white/95 px-[1rem] py-[1rem] shadow-[0_0.5rem_1.875rem_rgba(15,26,51,0.14)] backdrop-blur-sm md:max-w-[21rem] lg:max-w-[28rem] lg:px-[1.25rem] lg:py-[1.25rem]">
+        <div className="mt-[1.5rem] flex w-full min-w-0 flex-1 items-end justify-center md:mt-0 md:justify-start md:pb-[0.375rem] md:pl-[3rem] md:max-[1199.98px]:w-1/2 md:max-[1199.98px]:flex-none md:max-[1199.98px]:justify-center md:max-[1199.98px]:pl-0 md:max-[1199.98px]:-translate-x-[14%] lg:absolute lg:left-[46%] lg:top-[37.5%] lg:h-[43.5%] lg:w-[32.5%] lg:translate-x-0 lg:items-center lg:justify-center lg:overflow-y-auto lg:p-0">
+          <div className="w-full max-w-[28rem] rounded-[0.75rem] bg-white/95 px-[1rem] py-[1rem] shadow-[0_0.5rem_1.875rem_rgba(15,26,51,0.14)] backdrop-blur-sm md:max-w-[21rem] lg:my-auto lg:max-w-none lg:rounded-none lg:bg-transparent lg:px-[1rem] lg:py-[0.75rem] lg:shadow-none lg:backdrop-blur-none">
             <div className="flex items-center gap-[0.5rem]">
               <Home className="h-[1.125rem] w-[1.125rem] text-navy lg:h-[1.25rem] lg:w-[1.25rem]" />
               <h3 className="text-[0.875rem] font-bold uppercase tracking-[0.04em] text-navy lg:text-[1rem]">
@@ -204,7 +204,7 @@ export default function Subsidary() {
       </div>
 
       {/* Benefits bar — bottom */}
-      <div className="relative z-10 w-full bg-navy shadow-[0_-0.25rem_2.125rem_rgba(15,26,51,0.12)]">
+      <div className="relative z-10 w-full shrink-0 bg-navy shadow-[0_-0.25rem_2.125rem_rgba(15,26,51,0.12)]">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
           {benefits.map(({ Icon, title, sub }) => (
             <div

@@ -81,6 +81,13 @@ export default function Rooftop() {
     <section id="rooftop" className="w-full">
       {/* Hero area — content left, image right */}
       <div className="relative w-full overflow-hidden bg-white lg:min-h-[27.5rem]">
+        <Image
+          src="/rooftop/residential-rooftop-solar.jpg"
+          alt="Elevated solar panel installation on a residential rooftop"
+          fill
+          sizes="100vw"
+          className="hidden origin-top-right scale-[0.88] object-cover object-top lg:block"
+        />
         {/* Brand logo — top right */}
         <Image
           src="/_archive/khors-logo.png"
@@ -90,7 +97,7 @@ export default function Rooftop() {
           priority
           className="absolute right-4 top-4 z-10 h-auto w-[3.5rem] sm:right-6 sm:top-6 sm:w-[4.5rem] lg:right-8 lg:top-8 lg:w-[5.5rem]"
         />
-        <div className="flex w-full flex-col lg:flex-row">
+        <div className="relative flex w-full flex-col lg:flex-row">
           {/* Left content */}
           <div className="flex flex-1 flex-col justify-center px-5 py-8 sm:px-8 lg:max-w-[50%] lg:px-[6.25rem] lg:py-[2.5rem]">
             <div className="max-w-[34rem]">
@@ -119,13 +126,13 @@ export default function Rooftop() {
           </div>
 
           {/* Right image */}
-          <div className="relative min-h-[16.25rem] w-full overflow-hidden lg:min-h-[27.5rem] lg:w-[50%]">
+          <div className="relative aspect-[2.6/1] w-full overflow-hidden lg:hidden">
             <Image
-              src="/rooftop/house.png"
-              alt="House with rooftop solar panels"
+              src="/rooftop/residential-rooftop-solar.jpg"
+              alt="Elevated solar panel installation on a residential rooftop"
               fill
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="scale-[1.02] object-cover object-center"
+              sizes="100vw"
+              className="origin-top-right scale-[0.88] object-cover object-top"
             />
           </div>
         </div>

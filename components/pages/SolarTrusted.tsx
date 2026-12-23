@@ -50,8 +50,8 @@ export default function SolarTrusted() {
     <section id="solar-trusted" className="relative w-full overflow-hidden">
       {/* Background image — cover full screen */}
       <Image
-        src="/solar-trusted/background2.png"
-        alt="Khors Renewables trusted solar solutions"
+        src="/solar-trusted/solar-installation-team.jpg"
+        alt="Khors Renewables installation team beside rooftop solar panels"
         fill
         sizes="100vw"
         className="object-cover object-[center_25%]"

@@ -40,14 +40,16 @@ export default function Hero() {
   return (
     <section id="home" className="relative isolate flex min-h-[38.75rem] w-full flex-col overflow-hidden sm:min-h-[47.5rem] lg:min-h-[calc(100svh_-_5.75rem)]">
       {/* Background photo */}
+      <div className="absolute inset-0 -z-20 lg:left-[8%]">
       <Image
-        src="/hero/bg4.jpg"
-        alt="Solar technician standing above a city neighbourhood of rooftop solar homes"
+        src="/hero/rooftop-solar-family.jpg"
+        alt="Family enjoying their rooftop beneath solar panels"
         fill
         priority
-        sizes="100vw"
-        className="-z-20 object-cover object-[58%_60%] lg:object-[40%_60%]"
+        sizes="(min-width: 1024px) 92vw, 100vw"
+        className="object-cover object-[58%_60%] lg:object-[40%_60%]"
       />
+      </div>
 
       {/* White wash so the copy stays legible over the photo */}
       <div className="absolute inset-0 -z-10 bg-white/60 backdrop-blur-[0.1875rem] lg:hidden" />
